@@ -1,6 +1,5 @@
 {
   "buildCommand": "npx vite build",
-  "outputDirectory": "meeting-cost-app/dist",
-  "framework": "vite",
-  "rootDirectory": "meeting-cost-app"
+  "outputDirectory": "dist",
+  "framework": "vite"
 }
